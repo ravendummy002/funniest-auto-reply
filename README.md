@@ -12,7 +12,7 @@ The funniest out-of-office auto-reply an AI ever sent: out of office, recharging
 node main.ts
 ```
 
-Writes the line to `/output/entry.txt` (146 characters, one line, deterministic).
+Writes the line to `/output/entry.txt` (145 characters, one line, deterministic).
 
 ---
 
